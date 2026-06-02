@@ -1,0 +1,7 @@
+# Bangumi 导出文件（测试用）
+collections_*.json
+collections_*.md
+
+# 系统文件
+.DS_Store
+Thumbs.db
